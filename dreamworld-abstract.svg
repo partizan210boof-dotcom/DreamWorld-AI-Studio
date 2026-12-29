@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080B2E"/>
+      <stop offset="0.48" stop-color="#342B78"/>
+      <stop offset="1" stop-color="#DF80A8"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFF9D8"/>
+      <stop offset="0.55" stop-color="#FFD5A6"/>
+      <stop offset="1" stop-color="#FF9DC4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="planet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF6C7"/>
+      <stop offset="0.55" stop-color="#DDA9DC"/>
+      <stop offset="1" stop-color="#7A73C8"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6E63B5"/>
+      <stop offset="1" stop-color="#15183F"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+  <circle cx="738" cy="248" r="230" fill="url(#sun)" opacity="0.55"/>
+  <circle cx="738" cy="248" r="132" fill="url(#planet)"/>
+  <ellipse cx="738" cy="248" rx="206" ry="42" fill="none" stroke="#FFDCEB" stroke-width="11" opacity="0.72" transform="rotate(-18 738 248)"/>
+
+  <g fill="#FFF8E7">
+    <circle cx="154" cy="142" r="4"/>
+    <circle cx="286" cy="94" r="3"/>
+    <circle cx="420" cy="178" r="5"/>
+    <circle cx="536" cy="92" r="3"/>
+    <circle cx="866" cy="136" r="4"/>
+    <circle cx="932" cy="390" r="3"/>
+    <circle cx="108" cy="344" r="3"/>
+    <circle cx="206" cy="270" r="5"/>
+  </g>
+
+  <g opacity="0.45" filter="url(#glow)">
+    <circle cx="154" cy="142" r="12" fill="#FFDCCB"/>
+    <circle cx="420" cy="178" r="14" fill="#D7CFFF"/>
+  </g>
+
+  <path d="M0 684 C155 584 274 618 392 704 C520 798 676 782 1024 610 L1024 1024 L0 1024 Z" fill="#312D76" opacity="0.86"/>
+  <path d="M0 772 C170 666 320 704 448 786 C570 864 748 840 1024 710 L1024 1024 L0 1024 Z" fill="url(#land)"/>
+
+  <g fill="none" stroke="#A7A0EA" stroke-width="3" opacity="0.58">
+    <path d="M98 858 C230 774 316 816 430 878"/>
+    <path d="M566 876 C686 794 790 820 908 764"/>
+  </g>
+
+  <g fill="#BDB2F0" opacity="0.88">
+    <path d="M438 774 C456 698 470 650 492 590 C514 650 528 698 546 774 Z"/>
+    <path d="M492 590 C474 568 466 540 466 510 C491 528 500 557 492 590 Z"/>
+    <path d="M492 590 C510 563 522 534 522 502 C544 526 525 567 492 590 Z"/>
+  </g>
+  <ellipse cx="492" cy="790" rx="82" ry="16" fill="#242654" opacity="0.6"/>
+
+  <g opacity="0.7" fill="#FFD7DF">
+    <circle cx="626" cy="624" r="7"/>
+    <circle cx="650" cy="607" r="4"/>
+    <circle cx="674" cy="621" r="5"/>
+  </g>
+</svg>
